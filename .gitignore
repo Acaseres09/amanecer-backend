@@ -1,0 +1,12 @@
+# Directorio de dependencias de Node
+/node_modules
+
+# Archivos de depuración y logs de npm
+npm-debug.log
+.npm/
+
+# Base de datos local 
+db.json 
+
+# Variables de entorno 
+.env
